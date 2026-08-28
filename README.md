@@ -1,3 +1,3 @@
-#vite-plugin-module-loader
+# vite-plugin-module-loader
 
 Load modules in Vite dev.
